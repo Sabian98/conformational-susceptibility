@@ -15,6 +15,7 @@ Mpipi-Recharged.
 | `runnable/` | The same scripts with only the path prefixes changed, by `tools/build_runnable.py`, to `$CS_REPO` (this repository) and `$CS_DATA` (the data folder). Every change is listed in `audit/runnable_changes.csv`. |
 | `audit/` | How the contents were chosen. `manifest.csv` lists every script of the project, whether it is included, why, and its hash. |
 | `tools/` | The scripts that built all of the above. |
+| `data/labels/` | The per-chain results of the simulations as one table, `bender_mt_labels.csv` (21,671 rows for three force fields, five temperatures), with a column dictionary in its `README.md` and checksums. |
 
 Within `original/` and `runnable/`, `code/` holds the analysis and figure scripts, `code/gaivi_templates/` the run scripts that
 add the hydration forcings to CALVADOS-2 and Mpipi-Recharged simulations, and `bender_reanalysis/` two shared helper modules of
